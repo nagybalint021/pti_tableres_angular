@@ -1,0 +1,17 @@
+<h2>Restaurants:</h2>
+<table>
+    <tr>
+        <th>NAME</th>
+        <th>CAPACITY</th>
+        <th>OPEN</th>
+        <th>CLOSE</th>
+        <th>RESERVE</th>
+    </tr>
+    <tr *ngFor="let res of restaurants()">
+        <td> {{ res.name }}</td>
+        <td> {{ res.capacity }}</td>
+        <td> {{ res.open }}</td>
+        <td> {{ res.close }}</td>
+        <td><button (click)="reserve(res)">Reserve</button></td>
+    </tr>
+</table>

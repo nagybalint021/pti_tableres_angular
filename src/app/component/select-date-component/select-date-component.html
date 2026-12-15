@@ -1,0 +1,10 @@
+<h2>Date and Number of people:</h2>
+<form #dateForm="ngForm" (ngSubmit)="reserve(dateForm)">
+    <label for="day">Day:</label>
+    <input type="date" name="day" required ngModel />
+
+    <label for="person">Number of people:</label>
+    <input type="number" name="person" required ngModel />
+
+    <input type="submit" />
+</form>

@@ -1,0 +1,8 @@
+<h2>Select time:</h2>
+<form #timeForm="ngForm" (ngSubmit)="reserve(timeForm)">
+    <select name="time" ngModel>
+        <option *ngFor="let hour of availableTimes()" value="{{ hour }}">{{ hour }}:00</option>
+    </select>
+
+    <input type="submit" />
+</form>

@@ -1,0 +1,9 @@
+<p>{{ message() }}</p>
+
+<h3>Finalize your reservation:</h3>
+<p>Restaurant name: {{ service.restaurant?.name }}</p>
+<p>Your name: {{ service.name }}</p>
+<p>Your email: {{ service.email }}</p>
+<p>Reservation date: {{ service.day }}, {{ service.time }}:00</p>
+<p>Number of people: {{ service.person }}</p>
+<button (click)="finalize()">Finalize</button>
