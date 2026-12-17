@@ -4,6 +4,8 @@
 <p>Restaurant name: {{ service.restaurant?.name }}</p>
 <p>Your name: {{ service.name }}</p>
 <p>Your email: {{ service.email }}</p>
-<p>Reservation date: {{ service.day }}, {{ service.time }}:00</p>
+<p>Reservation date: {{ service.day }}, {{ service.startTime }}:00 - {{ service.endTime}}:00</p>
 <p>Number of people: {{ service.person }}</p>
+<input type="checkbox" name="tos" [(ngModel)]="tos" ngModel />
+<label for="tos">I Accept the Terms of Service</label>
 <button (click)="finalize()">Finalize</button>

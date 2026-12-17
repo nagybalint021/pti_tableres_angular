@@ -4,14 +4,16 @@ export class ReserveRequestDTO {
     email: string;
     person: number;
     day: Date;
-    time: number;
+    startTime: number;
+    endTime: number;
 
-    constructor(restaurantId: number, name: string, email: string, person: number, day: Date, time: number) {
+    constructor(restaurantId: number, name: string, email: string, person: number, day: Date, startTime: number, endTime: number) {
         this.restaurantId = restaurantId;
         this.name = name;
         this.email = email;
         this.person = person;
         this.day = day;
-        this.time = time;
+        this.startTime = startTime;
+        this.endTime = endTime;
     }
 }

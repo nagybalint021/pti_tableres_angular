@@ -8,7 +8,8 @@ export class ReservationService {
     email: string | null;
     person: number | null;
     day: Date | null;
-    time: number | null;
+    startTime: number | null;
+    endTime: number | null;
 
     constructor() {
         this.restaurant = null;
@@ -16,6 +17,7 @@ export class ReservationService {
         this.email = null;
         this.person = null;
         this.day = null;
-        this.time = null;
+        this.startTime = null;
+        this.endTime = null;
     }
 }
